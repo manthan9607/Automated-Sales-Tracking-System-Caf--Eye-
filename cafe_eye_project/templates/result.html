@@ -1,0 +1,18 @@
+
+<html>
+<body>
+
+<h2>Detected Items</h2>
+
+<ul>
+{% for item in items %}
+<li>{{item.name}} - ₹{{item.price}}</li>
+{% endfor %}
+</ul>
+
+<h3>Total Bill: ₹{{total}}</h3>
+
+<a href="/">Back</a>
+
+</body>
+</html>
